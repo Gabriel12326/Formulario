@@ -1,0 +1,132 @@
+body {
+    margin: 0;
+    background: #2c2c2c;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    width: 750px;
+    margin: 40px auto;
+    background: #f4f4f4;
+    padding: 40px 60px;
+    position: relative;
+}
+
+.top-banner {
+    text-align: center;
+    font-size: 12px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 38px;
+    font-weight: 900;
+    letter-spacing: 4px;
+    margin: 10px 0;
+}
+
+.gym-name {
+    background: #39ff14;
+    display: block;
+    width: fit-content;
+    margin: 15px auto 30px auto;
+    padding: 8px 25px;
+    font-weight: bold;
+}
+
+label {
+    font-size: 12px;
+    font-weight: bold;
+    display: block;
+    margin-top: 15px;
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid #999;
+    background: transparent;
+    padding: 6px 0;
+    font-size: 14px;
+}
+
+.radio-group {
+    margin-top: 5px;
+    font-size: 13px;
+}
+
+.radio-group input {
+    margin-left: 15px;
+}
+
+.info-text {
+    font-size: 10px;
+    color: #555;
+    margin-top: 25px;
+    line-height: 1.4;
+}
+
+/* -------- FECHA Y FIRMA -------- */
+
+.signatures {
+    margin-top: 30px;
+}
+
+.signatures div {
+    margin-bottom: 20px;
+}
+
+.signatures input {
+    width: 200px;              /* Línea más corta */
+    border: none;
+    border-bottom: 1px solid #000;
+    background: transparent;
+}
+
+/* ------------------------------- */
+
+.thanks {
+    color: #39ff14;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.bottom-bar {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+    font-size: 12px;
+}
+
+.logo-box {
+    position: absolute;
+    right: 20px;
+    bottom: 80px;
+    background: #39ff14;
+    padding: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.arrows-top::before {
+    content: "➤➤➤";
+    color: #39ff14;
+    font-size: 40px;
+    position: absolute;
+    left: 40px;
+    top: 60px;
+}
+
+.arrows-bottom::before {
+    content: "➤➤➤";
+    color: #39ff14;
+    font-size: 40px;
+    position: absolute;
+    right: 30px;
+    bottom: 120px;
+}

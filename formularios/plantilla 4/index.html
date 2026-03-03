@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario Médico</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="page">
+
+    <!-- ENCABEZADO -->
+    <div class="header">
+    
+
+        <div>
+            <h1>FORMULARIO MÉDICO</h1>
+            <h2>NOMBRE DEL CENTRO MÉDICO</h2>
+        </div>
+    </div>
+
+    <!-- CONTENIDO -->
+    <div class="content">
+
+        <div class="section">
+            <h3>INFORMACIÓN DEL PACIENTE</h3>
+
+            <label>Nombre y Apellidos:</label>
+            <input type="text">
+
+            <label>Fecha de Nacimiento:</label>
+            <input type="text">
+
+            <label>Dirección:</label>
+            <input type="text">
+
+            <label>Teléfono:</label>
+            <input type="text">
+
+            <label>Sexo:</label>
+            <div class="radio-group">
+                <label><input type="radio" name="sexo"> Masculino</label>
+                <label><input type="radio" name="sexo"> Femenino</label>
+                <label><input type="radio" name="sexo"> Otro</label>
+            </div>
+
+            <label>Código Postal:</label>
+            <input type="text">
+
+            <label>Correo Electrónico:</label>
+            <input type="text">
+        </div>
+
+        <div class="section">
+            <div class="section-row">
+                <h3>MOTIVO DE LA VISITA</h3>
+                <span>Describir los síntomas o el motivo de esta visita</span>
+            </div>
+
+            <textarea class="motivo-textarea"></textarea>
+        </div>
+
+        <div class="section">
+            <h3>INFORMACIÓN DEL SEGURO</h3>
+
+            <label>Seguro Proveniente:</label>
+            <input type="text">
+
+            <label>Número de Póliza:</label>
+            <input type="text">
+        </div>
+
+        <div class="section">
+            <h3>INFORMACIÓN DE CONTACTO EN CASO DE EMERGENCIA</h3>
+
+            <label>Nombre y Apellidos:</label>
+            <input type="text">
+
+            <label>Número de Teléfono:</label>
+            <input type="text">
+
+            <label>Email:</label>
+            <input type="text">
+        </div>
+
+        <!-- FIRMA -->
+        <div class="footer-signature">
+            <div class="signature-left">
+                Mes, 10, 2029
+            </div>
+
+            <div class="signature-right">
+                <div class="signature-line"></div>
+                <div class="signature-name">Nombre y Apellidos</div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <div>
+            <strong>WWW.YOURWEBHERE.COM</strong><br>
+            @superclinica
+        </div>
+        <div class="footer-logo">TU<br>LOGO</div>
+    </div>
+
+</div>
+
+</body>
+</html>

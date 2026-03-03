@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Application For Permit</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!--  TITULO PRINCIPAL  -->
+    <div class="header">
+        APPLICATION FOR PERMIT
+    </div>
+
+    <div class="top-container">
+
+        <!--  COLUMNA IZQUIERDA SUPERIOR  -->
+        <div class="left-column">
+
+            <!-- Sección Applying For -->
+            <div class="section-title">
+                Applying For A
+                <span class="small">(Check any that apply)</span>
+            </div>
+
+            <div class="checkbox-row">
+                <label><input type="checkbox"> Permit</label>
+                <label><input type="checkbox"> ID Card</label>
+                <label><input type="checkbox"> Renewal</label>
+                <label><input type="checkbox"> Replacement</label>
+            </div>
+
+            <!-- Sección Personal -->
+            <div class="section-title">Your Personal</div>
+
+            <div class="form-row">
+                <label>Full Last Name</label>
+                <input type="text">
+            </div>
+
+            <div class="form-row">
+                <label>Full First Name</label>
+                <input type="text">
+            </div>
+
+            <div class="form-row-inline">
+                <label>Date of birth</label>
+                <input type="date">
+                <span class="gender">
+                    Gender
+                    <label><input type="checkbox"> Male</label>
+                    <label><input type="checkbox"> Female</label>
+                </span>
+            </div>
+
+            <div class="form-row">
+                <label>Nationality</label>
+                <input type="text">
+            </div>
+
+        </div>
+
+        <!--  COLUMNA DERECHA SUPERIOR  -->
+        <div class="right-column">
+
+            <!-- Sección de informacion de identificacion  -->
+            <div class="section-title">Identification Information</div>
+
+            <div class="yesno">Driver license?
+                <label><input type="checkbox"> Yes</label>
+                <label><input type="checkbox"> No</label>
+            </div>
+
+            <div class="yesno">Learner permit?
+                <label><input type="checkbox"> Yes</label>
+                <label><input type="checkbox"> No</label>
+            </div>
+
+            <div class="yesno">Non-driver ID Card?
+                <label><input type="checkbox"> Yes</label>
+                <label><input type="checkbox"> No</label>
+            </div>
+
+            <!-- Texto descriptivo -->
+            <p class="info-text">
+                The objectives will be based on how you gain sales by acquiring and keeping customers.
+                A marketing strategy helps on making good messages with the right twist of marketing
+                approaches in order to have a good outcome of your sales and marketing activities.
+            </p>
+
+            <!-- Caja para subir foto -->
+            <div class="photo-box">
+                <input type="file" accept="image/*">
+                <span>PHOTO HERE</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!--  Numero de identificacion  -->
+    <div class="section-title full">ID card number and Details</div>
+
+    <div class="id-number">
+        <input maxlength="1">
+        <input maxlength="1">
+        <input maxlength="1">
+        <input maxlength="1">
+        <input maxlength="1">
+        <input maxlength="1">
+        <input maxlength="1">
+        <input maxlength="1">
+    </div>
+
+    <div class="small-text">
+        enter the identification number it appears on the card
+    </div>
+
+    <div class="triple-row">
+        <div>
+            <label>Date of Expiration:</label>
+            <input type="date">
+        </div>
+        <div>
+            <label>Type of License:</label>
+            <input type="text">
+        </div>
+        <div>
+            <label>Out-of-State License ID No:</label>
+            <input type="text">
+        </div>
+    </div>
+
+    <!--  Datos personales  -->
+    <div class="double-section">
+
+        <div class="left-side">
+            <div class="section-title">Your Personal Details</div>
+
+            <div class="form-row-inline">
+                <label>Hight</label>
+                <input type="text" class="small-input">
+                <label>Eye color</label>
+                <input type="text" class="small-input">
+            </div>
+
+            <div class="form-row">
+                <label>Email Address: (optional)</label>
+                <input type="email">
+            </div>
+
+            <div class="form-row">
+                Status:
+                <label><input type="checkbox"> Single</label>
+                <label><input type="checkbox"> Married</label>
+                <label><input type="checkbox"> Devoreced</label>
+            </div>
+
+            <div class="form-row">
+                <label>Others</label>
+                <input type="text">
+            </div>
+
+        </div>
+
+        <div class="right-side">
+            <div class="section-title">Contact Details</div>
+
+            <div class="form-row">
+                <label>Home Phone No.</label>
+                <input type="text">
+            </div>
+
+            <div class="form-row">
+                <label>Mobile Phone No.</label>
+                <input type="text">
+            </div>
+
+            <div class="form-row-inline">
+                <div>
+                    <label>Fax No.</label>
+                    <input type="text">
+                </div>
+                <div>
+                    <label>Work Phone No.</label>
+                    <input type="text">
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!--  DIRECCIONES  -->
+    <div class="address-section">
+
+        <div class="left-side">
+            <strong>Address where you live</strong>
+
+            <div class="form-row-inline">
+                <div><label>Unit No.</label><input></div>
+                <div><label>Street No.</label><input></div>
+                <div><label>Street</label><input></div>
+            </div>
+
+            <div class="form-row-inline">
+                <div><label>Town/City</label><input></div>
+                <div><label>State</label><input></div>
+                <div><label>Post Code</label><input></div>
+            </div>
+
+            <div class="form-row">
+                <label>Country</label>
+                <input>
+            </div>
+        </div>
+
+        <div class="right-side">
+            <strong>Address where you get your mail</strong>
+            <div class="small-text">(This address will appear on your document)</div>
+
+            <div class="form-row">
+                <input placeholder="Unit No - City or Town - State - Post Code - Country">
+            </div>
+
+            <div class="form-row">
+                Has your mailing address changed?
+                <label><input type="checkbox"> Yes</label>
+                <label><input type="checkbox"> No</label>
+            </div>
+
+            <div class="form-row">
+                <label>Other change:</label>
+                <input placeholder="(new license class, wrong date of birth, etc.)">
+            </div>
+        </div>
+
+    </div>
+
+    <!--  Numeor de seguridad  -->
+    <div class="section-title full">Social security number (SSN)*</div>
+
+    <div class="ssn-row">
+        <input maxlength="3"> -
+        <input maxlength="2"> -
+        <input maxlength="4">
+    </div>
+
+    <p class="info-text small">
+        Putting your strategy into action is how your marketing plan should work.
+        Marketing budgets will be set, at the same time it will also show you how you're going to work with your targets,
+        it maybe through networking, advertising etc. Having the perfect timing with your activities to fit your customers
+        buying cycles will help you saving money and maximizing sales. The marketing plan should be innovativ
+    </p>
+
+    <!--  PREGUNTAS  -->
+    <div class="questions-box">
+
+        <ol>
+            <li>Do you wear glasses or contact lenses?</li>
+            <li>Do you have a physical or mental condition which requires that you take medication?</li>
+            <li>Have you ever had a seizure, blackout , or loss of consciousness?</li>
+            <li>Do you have a physical condition which requires you to use special equipment in order to work?</li>
+            <li>Have you ever had a seizure, blackout , or loss of consciousness?</li>
+            <li>Have you been convicted within the past ten years in this state or elsewhere of any offense</li>
+            <li>Have you resulting from your operation of, or involving , a motor vehicle?</li>
+        </ol>
+
+        <div class="yesno-column">
+            <div><input type="checkbox"> Yes <input type="checkbox"> No</div>
+            <div><input type="checkbox"> Yes <input type="checkbox"> No</div>
+            <div><input type="checkbox"> Yes <input type="checkbox"> No</div>
+            <div><input type="checkbox"> Yes <input type="checkbox"> No</div>
+            <div><input type="checkbox"> Yes <input type="checkbox"> No</div>
+            <div><input type="checkbox"> Yes <input type="checkbox"> No</div>
+            <div><input type="checkbox"> Yes <input type="checkbox"> No</div>
+        </div>
+
+    </div>
+
+    <!--  TERMINOS Y FIRMA  -->
+    <div class="bottom-section">
+
+        <div class="terms">
+            <strong>Terms & Conditions</strong>
+            <p>
+                Improvement should be measured regularly and assessed in
+                order for you to know what’s beneficial and what is not.
+                This will help you set new targets.
+            </p>
+        </div>
+
+        <div class="signature-area">
+            <label><strong>Signature:</strong></label>
+            <input class="signature-input">
+            <label>Date:</label>
+            <input type="date">
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
